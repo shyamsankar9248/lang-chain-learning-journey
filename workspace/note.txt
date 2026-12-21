@@ -1,0 +1,5 @@
+LangChain Quick Notes:
+
+- **Modular Framework**: LangChain provides a set of modular components (prompts, LLMs, memory, agents, etc.) that can be easily combined to build complex LLM-powered applications.
+- **Extensive Integrations**: It supports integration with many data sources, APIs, and tools (e.g., vector stores, databases, web APIs), enabling seamless retrieval-augmented generation and tool usage.
+- **Flexible Execution**: Offers both synchronous and asynchronous execution, along with support for streaming, callbacks, and tracing, making it adaptable for production‑grade deployments.
