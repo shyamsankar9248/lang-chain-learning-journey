@@ -33,7 +33,7 @@ This repository documents my practical learning, coding experiments, and impleme
 - Agent Middleware
 
 ### 3. Asynchronous Programming
-- Async and Await
+- Async and Await.
 - Coroutines
 - Asyncio
 - Asynchronous Agent Execution
